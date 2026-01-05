@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+    <form>
+        <fieldset class="personal-info">
+
+            <legend>Личные данные</legend>
+
+           <p><label for="username">Имя:</label>
+            <input type="text" id="username" name="username" required/></p> 
+
+           <p><label for="email">Email:</label>
+            <input type="email" id="email" name="email" required/></p>
+
+            <p><label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" required/></p>
+
+        </fieldset>
+
+        <fieldset class="additional-info">
+
+            <legend>Дополнительная информация</legend>
+            
+            <p><label for="user-age">Возраст:</label>
+            <input id="age" name="user-age" type="number" min="1" required/></p>
+
+            <p><label for="select-form">Пол:</label>
+            <select id="select-form" class="select-form" required>
+                <option value="male">Мужской</option>
+                <option value="female">Женский</option>
+                <option value="another">Другое</option>
+            </select></p>
+
+            <p>Интересы:</p>
+            <p>
+                <label for="programming"><input
+                type="checkbox"
+                id="programming"
+                name="interests"/>Программирование</label><br>
+
+                
+                <label for="design"><input
+                type="checkbox"
+                id="design"
+                name="interests"/>Дизайн</label><br>
+
+                
+                <label for="music"><input
+                type="checkbox"
+                id="music"
+                name="interests"/>Музыка</label>
+            </p>
+        </fieldset>
+
+        <fieldset class="message">
+
+            <legend>Сообщение</legend>
+
+            <label for="message">Ваше сообщение:</label> <br>
+            <textarea name="user-message" id="message" rows="8" cols="40"></textarea> <br>
+
+            <input type="submit" value="Отправить"/>
+
+            <input type="reset" value="Сбросить"/>
+
+        </fieldset>
+    </form>
+</body>
+</html>
